@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie tv Explorer</title>
+    <link rel="stylesheet" href="Css/Style.css">
+    <link rel="stylesheet" href="Show.html">
+    <link rel="icon"  href="Favorito.html">
+</head>
+<body>
+    <header class="header">
+        <h1>Movie tv Explorer</h1>
+        <div class="search-bar">
+            <input type="text" placeholder="Busqueda de peliculas y series de tv...">
+            <button id="searchBtn">Buscar</button>
+
+            <select id="Filtro de peliculas">
+                 <option value="All">Todos</option>
+                  <option value="Drama">Drama</option>
+                   <option value="Comedia">Comedia</option>
+                    <option value="Accion">Accion</option>
+                     <option value="Crimen">Crimen</option>
+            </select>
+        </div>
+    </header>
+
+    <main>
+    <div id="container"></div>
+
+    <div id="pagination">
+      <button id="prev">Anterior</button>
+      <span id="pageInfo"></span>
+      <button id="next">Siguiente</button>
+    </div>
+  </main>
+
+  <script type="module" src="Script/main.js"></script>
+</body>
+</html>

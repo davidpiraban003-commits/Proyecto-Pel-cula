@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Favoritos</title>
+</head>
+<body>
+
+<h1>Favoritos</h1>
+<div id="favContainer"></div>
+
+<script>
+const favs = JSON.parse(localStorage.getItem("favorites")) || [];
+const container = document.getElementById("favContainer");
+
+if (favs.length === 0) {
+  container.innerHTML = "No hay favoritos";
+}
+
+favs.forEach(f => {
+  const div = document.createElement("div");
+  div.innerHTML = `
+    <h3>${f.name}</h3>
+    <a href="show.html?id=${f.id}">Ver</a>
+  `;
+  container.appendChild(div);
+});
+</script>
+
+</body>
+</html>
